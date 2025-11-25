@@ -1,0 +1,2 @@
+audioPlayer.src = `audio/alafasy/${surah.number}.mp3`;
+audioPlayer.play();
